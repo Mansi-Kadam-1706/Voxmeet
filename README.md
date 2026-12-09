@@ -5,7 +5,7 @@ A real-time video conferencing app with peer-to-peer audio/video calls, screen s
 **Live:** https://apnafrontend-lcb3.onrender.com
 > Hosted on a free tier, so the first load may take ~30 seconds.
 
-**Demo video:** [Watch on YouTube](<your-unlisted-youtube-link>)
+**Demo video:** [Watch on YouTube]
 
 ![Voxmeet call](./screenshots/call.png)
 ![Screen sharing](./screenshots/screen-share.png)
@@ -59,4 +59,4 @@ Open http://localhost:<port> in your browser.
 - First load is slow on the free hosting tier
 
 ## Author
-Mansi Kadam · [LinkedIn](https://linkedin.com/in/mansi-kadam-597182371) · kadammansi1706@gmail.com
+Mansi Kadam · [LinkedIn](https://linkedin.com/in/mansi-kadam-597182371) 
